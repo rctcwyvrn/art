@@ -11,7 +11,7 @@ We hope that if you see some of yourself in our paintings that you take care of 
 
 ## What I make
 
-Oil on canvas, and digital art on an old iPad. Currently painting part-time with the Art Students League of NYC.
+Oil on canvas and digital art on an old iPad. Currently painting part-time with the Art Students League of NYC.
 
 ## Why
 

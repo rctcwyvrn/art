@@ -17,3 +17,10 @@ smart_punctuation = true
 # and templates/piece.html when calling resize_image.
 thumb_width = 720
 full_width = 1800
+
+# Link-preview image for pages without their own work image (home, statement,
+# resume, 404). Work pages preview their own image instead. Path is relative
+# to content/. og_width bounds the longest side; the art is never cropped.
+og_image = "works/misgendering/image.jpg"
+og_image_alt = "Painting: three large blue male-symbol markers stabbing into a girl, blood pooling on the floor."
+og_width = 1200

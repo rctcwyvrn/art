@@ -40,3 +40,14 @@
 
 **Did:**
 - `templates/index.html` renders all of `statement.md` via `get_page` below the grid in `section#statement`, with its own placeholder notice; `.home-statement` styles in `sass/_prose.scss`; sidecars updated. Committed, not pushed.
+
+## 19:05 Home blurb (interrupted)
+**User:** Add a short blurb section before the images
+**Asked:** "The home page already has a slot before the images: … Is that the blurb you mean, or something separate?" (Make the intro the blurb (Recommended) / Add a separate blurb / Blurb with a heading) + "What should the blurb say? …" (Leave a placeholder / Draft from the work / I'll paste it) → both **[No preference]**, then user interrupted.
+**Did:** nothing; user later filled `_index.md` themselves in commit 7509711.
+
+## 21:10 Link preview image
+**User:** change the default preview image for links pasted into chat windows to preview the misgendering (2026) piece
+**Did:**
+- New `templates/partials/social_meta.html` (OG + Twitter tags); default image `config.extra.og_image` = `works/misgendering/image.jpg`, works preview their own image; fit into 1200px square, no crop.
+- Found my bug: `static/processed_images/` (zola resize cache, 20 MB) was committed since 121b5b4; now gitignored + untracked. Lesson added. Committed, not pushed.

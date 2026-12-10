@@ -1,1 +1,3 @@
 public/
+# zola 0.23 writes its resize_image cache here; regenerated on every build
+static/processed_images/

@@ -1,0 +1,29 @@
+{#- Link-preview tags (Open Graph + Twitter card) for chat apps and social sites. -#}
+{%- if page and page.extra.image -%}
+  {%- set og_src = page.colocated_path ~ page.extra.image -%}
+  {%- set og_alt = page.extra.alt | default(value=page.title) -%}
+{%- else -%}
+  {%- set og_src = config.extra.og_image -%}
+  {%- set og_alt = config.extra.og_image_alt -%}
+{%- endif -%}
+{%- if page -%}
+  {%- set og_title = page.title -%}{%- set og_url = page.permalink -%}
+  {%- set og_desc = page.description | default(value=config.description) -%}
+{%- elif section -%}
+  {%- set og_title = section.title | default(value=config.title) -%}{%- set og_url = section.permalink -%}
+  {%- set og_desc = section.description | default(value=config.description) -%}
+{%- else -%}
+  {%- set og_title = config.title -%}{%- set og_url = config.base_url -%}
+  {%- set og_desc = config.description -%}
+{%- endif -%}
+{%- set og_img = resize_image(path=og_src, width=config.extra.og_width, height=config.extra.og_width, op="fit") %}
+  <meta property="og:site_name" content="{{ config.title }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ og_title }}">
+  <meta property="og:description" content="{{ og_desc }}">
+  <meta property="og:url" content="{{ og_url }}">
+  <meta property="og:image" content="{{ og_img.url }}">
+  <meta property="og:image:width" content="{{ og_img.width }}">
+  <meta property="og:image:height" content="{{ og_img.height }}">
+  <meta property="og:image:alt" content="{{ og_alt }}">
+  <meta name="twitter:card" content="summary_large_image">

@@ -6,7 +6,7 @@ Page shell every template extends: head, header nav, placeholder banner, footer.
 ## Interface
 - Blocks: `title`, `description`, `content`.
 - Nav links to `@/works/_index.md`, `@/statement.md`, `@/resume.md` — removing any of those content files breaks the build.
-- Includes `partials/placeholder_banner.html`.
+- Includes `partials/placeholder_banner.html`, and `partials/social_meta.html` in the head (link-preview tags).
 - Loads `/style.css` with cachebust.
 
 ## Implementation

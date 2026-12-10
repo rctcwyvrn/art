@@ -1,7 +1,7 @@
 # Served from GitHub Pages under the custom domain in static/CNAME.
 base_url = "https://art.ririryn.com"
 title = "ririryn art"
-description = "Art portfolio, resume, and statement of intent."
+description = "Just a girl making some art. An art porfolio"
 default_language = "en"
 
 compile_sass = true

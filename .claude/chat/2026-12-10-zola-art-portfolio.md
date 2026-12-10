@@ -51,3 +51,8 @@
 **Did:**
 - New `templates/partials/social_meta.html` (OG + Twitter tags); default image `config.extra.og_image` = `works/misgendering/image.jpg`, works preview their own image; fit into 1200px square, no crop.
 - Found my bug: `static/processed_images/` (zola resize cache, 20 MB) was committed since 121b5b4; now gitignored + untracked. Lesson added. Committed, not pushed.
+
+## 21:20 Already pushed
+**User:** ive already pushed
+**Did:**
+- origin/main is at 7509711 (cache already in public history); 93231f5 is 1 commit ahead, unpushed. Dropped the history-rewrite offer; updated the image-cache lesson.

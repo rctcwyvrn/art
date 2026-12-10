@@ -1,0 +1,13 @@
+{# Expects `grid_pages` (array of work pages) in scope. #}
+<ul class="grid">
+  {%- for work in grid_pages %}
+  {%- set thumb = resize_image(path=work.colocated_path ~ work.extra.image, width=config.extra.thumb_width, op="fit_width") %}
+  <li class="grid-item">
+    <a href="{{ work.permalink }}">
+      <img src="{{ thumb.url }}" width="{{ thumb.width }}" height="{{ thumb.height }}"
+           alt="{{ work.extra.alt | default(value=work.title) }}" loading="lazy">
+      <span class="grid-caption">{{ work.title }}{% if work.date %}, {{ work.date | date(format="%Y") }}{% endif %}</span>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>

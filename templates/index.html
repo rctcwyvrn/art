@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="intro prose">
+  {{ section.content | safe }}
+</section>
+{% set works = get_section(path="works/_index.md") %}
+{% set grid_pages = works.pages %}
+{% include "partials/grid.html" %}
+{% endblock content %}

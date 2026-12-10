@@ -1,0 +1,6 @@
+{
+  "roots": ["templates", "sass", ".github/workflows"],
+  "extensions": [".html", ".scss", ".yml"],
+  "include": ["shell.nix", "config.toml"],
+  "sidecar_suffix": ".md"
+}

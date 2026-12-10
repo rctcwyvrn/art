@@ -1,0 +1,19 @@
+# Served from GitHub Pages under the custom domain in static/CNAME.
+base_url = "https://art.ririryn.com"
+title = "ririryn"
+description = "Art portfolio, resume, and statement of intent."
+default_language = "en"
+
+compile_sass = true
+minify_html = false
+build_search_index = false
+generate_feeds = false
+
+[markdown]
+smart_punctuation = true
+
+[extra]
+# Thumbnail and full-view widths in px, used by templates/partials/grid.html
+# and templates/piece.html when calling resize_image.
+thumb_width = 720
+full_width = 1800

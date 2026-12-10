@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} · {{ config.title }}{% endblock title %}
+{% block description %}{{ page.description | default(value=page.title) }}{% endblock description %}
+{% block content %}
+{% set full = resize_image(path=page.colocated_path ~ page.extra.image, width=config.extra.full_width, op="fit_width") %}
+<article class="piece">
+  <figure class="piece-figure">
+    <a href="{{ page.permalink ~ page.extra.image }}">
+      <img src="{{ full.url }}" width="{{ full.width }}" height="{{ full.height }}"
+           alt="{{ page.extra.alt | default(value=page.title) }}">
+    </a>
+  </figure>
+  <div class="piece-meta">
+    <h1>{{ page.title }}</h1>
+    <dl>
+      {% if page.date %}<dt>year</dt><dd>{{ page.date | date(format="%Y") }}</dd>{% endif %}
+      {% if page.extra.medium %}<dt>medium</dt><dd>{{ page.extra.medium }}</dd>{% endif %}
+      {% if page.extra.dimensions %}<dt>size</dt><dd>{{ page.extra.dimensions }}</dd>{% endif %}
+    </dl>
+    {% if page.content %}<div class="prose">{{ page.content | safe }}</div>{% endif %}
+  </div>
+  <nav class="piece-nav">
+    {# Grid is newest-first; with sort_by = "date", `lower` is the newer neighbour. #}
+    {% if page.lower %}<a href="{{ page.lower.permalink }}">&larr; {{ page.lower.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.higher %}<a href="{{ page.higher.permalink }}">{{ page.higher.title }} &rarr;</a>{% endif %}
+  </nav>
+</article>
+{% endblock content %}

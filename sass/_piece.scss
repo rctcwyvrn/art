@@ -1,0 +1,36 @@
+// Single work page: image first, metadata beside it on wide screens.
+.piece {
+  display: grid;
+  gap: 2rem;
+}
+
+@media (min-width: 60rem) {
+  .piece { grid-template-columns: minmax(0, 3fr) minmax(16rem, 1fr); align-items: start; }
+  .piece-nav { grid-column: 1 / -1; }
+}
+
+.piece-figure { margin: 0; }
+.piece-figure img { max-height: 85vh; width: auto; margin: 0 auto; }
+
+.piece-meta h1 { font-weight: 400; font-size: 1.5rem; margin: 0 0 1rem; }
+
+.piece-meta dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1rem;
+  margin: 0 0 1.5rem;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}
+.piece-meta dt { color: var(--muted); }
+.piece-meta dd { margin: 0; }
+
+.piece-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}

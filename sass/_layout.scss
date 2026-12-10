@@ -1,0 +1,43 @@
+// Site chrome: header, main column, footer, placeholder banner.
+.site-header, main, .site-footer {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding-top: 2rem;
+  padding-bottom: 2.5rem;
+  font-family: var(--font-ui);
+}
+
+.site-name { font-weight: 600; text-decoration: none; letter-spacing: 0.02em; }
+
+.site-nav { display: flex; gap: 1.25rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+
+.site-footer {
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+}
+
+.page-title { font-weight: 400; font-size: 1.75rem; margin: 0 0 1.5rem; }
+
+.placeholder-banner {
+  max-width: var(--page-max);
+  margin: 0 auto 1.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+}

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Not found · {{ config.title }}{% endblock title %}
+{% block content %}
+<article class="prose">
+  <h1 class="page-title">Not found</h1>
+  <p>Nothing here. Try the <a href="{{ get_url(path='@/works/_index.md') }}">works</a>.</p>
+</article>
+{% endblock content %}

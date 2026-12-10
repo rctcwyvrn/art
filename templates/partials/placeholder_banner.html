@@ -1,0 +1,6 @@
+{%- set ph = false -%}
+{%- if page and page.extra.placeholder -%}{%- set ph = true -%}
+{%- elif section and section.extra.placeholder -%}{%- set ph = true -%}{%- endif -%}
+{%- if ph -%}
+<p class="placeholder-banner">Placeholder content &mdash; replace before publishing.</p>
+{%- endif -%}

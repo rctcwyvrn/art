@@ -25,7 +25,20 @@ image = "image.jpg"
 alt = "What the image shows"
 medium = "Oil on linen"
 dimensions = "40 × 50 cm"
+
+# Optional extra shots (detail, in-studio), shown under the main image:
+[[extra.images]]
+file = "studio.jpg"
+alt = "The piece on an easel"
 +++
+```
+
+## Image metadata
+
+Strip metadata from phone photos before committing; they carry GPS. Keep the color profile, because most Pixel shots are Display P3:
+
+```sh
+nix-shell --run 'exiftool -overwrite_original -all= -tagsfromfile @ -icc_profile content/works/<slug>/*.jpg'
 ```
 
 ## Before publishing

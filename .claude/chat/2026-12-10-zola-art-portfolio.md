@@ -10,3 +10,24 @@
 - Moved `~/code/.git` → `~/code/art-portfolio/.git`; built hand-written zola site (templates, sass partials, 6 placeholder works, statement, resume), pinned `shell.nix`, nix-based Pages workflow, `static/CNAME` art.ririryn.com, sidecars + `.claude/sidecar.json`.
 - Lessons: zola parses `.md` sidecars under `templates/` as Tera; project pages inherit the user site's custom domain.
 - Committed on `main`, not pushed.
+
+## 18:10 Import art from Immich share
+**User:** Add from https://photos.wintergarden.systems/s/lilysart
+**Asked:**
+- "Fetching the album hits clover's immich-public-proxy (via nixos1 nginx). What I'd run, from this machine only: (1) `curl -sL https://photos.wintergarden.systems/s/lilysart` once to read the album page and list the asset IDs; (2) one `curl` per photo for its original, via the proxy's `/share/photo/<key>/<id>/original` path, or its single album-zip download if it offers one. That's read-only on the public share link: no ssh, nothing run on clover. OK to run that, or would you rather download it yourself?" Options: Yes, run those curls / I'll download it myself. → **Yes, run those curls**
+- "There are 6 placeholder works in `content/works/placeholder-1..6/`. What happens to them when the real art comes in?" Options: Delete all 6 (Recommended) / Keep them for now. → **Delete all 6 (Recommended)**
+- "Each piece's page shows title, year, medium and size. Immich gives me the filename, the EXIF/upload date, and any description you typed in Immich. Nothing else. Where should each piece's metadata come from?" Options: Immich data + flag as TODO / 'Untitled' + date only / I'll give a list. → **'Untitled' + date only**
+- "I left Git LFS out, so the image files live in git. Phone and camera originals are often 4–15 MB each, and every version stays in history forever. Should I shrink them before committing?" Options: Downscale to 2400px (Recommended) / Commit originals as-is / Originals via Git LFS. → **Commit originals as-is**
+
+**Did:**
+- Downloaded 12 originals (1 page GET + 12 GETs to the share link); replaced placeholders with `content/works/untitled-01..12` (date-sorted, descriptive alt text, `extra.immich_id`).
+- Found GPS in 9/12 EXIF + 2 embedded motion-photo videos; stripped GPS/XMP/trailers in the working tree (pixels untouched), left uncommitted pending user decision. #10/#11 are the same painting (easel shot + close-up).
+
+## 18:30 Metadata + duplicate decisions
+**Asked:**
+- "9 of the 12 phone JPEGs had exact GPS in their EXIF: 8 at one spot in midtown Manhattan (~40°45'59"N 73°58'50"W, which looks like the studio) and the water lilies (`untitled-12`) at ~40°40'06"N 73°57'35"W in Brooklyn, which might be home. #01 and #09 are also Pixel motion photos with 1.8 MB and 2.5 MB of video (possibly with audio) stuck on the end of the JPEG. You chose 'originals as-is' for size. The working tree currently has the stripped copies: same pixels and resolution, but GPS, XMP and the video trailers removed. Which version should be committed?" Options: Commit stripped (Recommended) / Strip everything / Commit true originals. → **Strip everything**
+- "`untitled-10` (studio shot on the easel) and `untitled-11` (close-up) are the same painting, the three blue-headed figures from 2026-12-09. Right now they're two separate grid entries. The template only supports one image per work." Options: Keep only the close-up / Keep both as separate entries / One work, two images. → **One work, two images**
+
+**Did:**
+- `exiftool -all=` on all images, then restored ICC profiles from originals (10/12 are Display P3; my "usually sRGB" premise was wrong). Merged the duplicate into `untitled-10` (close-up main + `studio.jpg`); renumbered to 11 works.
+- Added optional `[[extra.images]]` to `templates/piece.html` + `.piece-images` in `sass/_piece.scss`; exiftool added to `shell.nix`; README, sidecars, and lesson updated. Committed, not pushed.

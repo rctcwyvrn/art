@@ -9,6 +9,7 @@
   .piece-nav { grid-column: 1 / -1; }
 }
 
+.piece-images { display: grid; gap: var(--gap); }
 .piece-figure { margin: 0; }
 .piece-figure img { max-height: 85vh; width: auto; margin: 0 auto; }
 

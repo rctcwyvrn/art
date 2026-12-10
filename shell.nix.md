@@ -1,10 +1,10 @@
 # shell.nix
 
 ## Function
-Dev environment: pins nixpkgs and provides `zola`, the site's entire toolchain.
+Dev environment: pins nixpkgs and provides `zola` (builds the site) and `exiftool` (strips photo metadata before commit).
 
 ## Interface
-- `nix-shell` → `zola` on PATH (0.23.6 at the current pin).
+- `nix-shell` → `zola` (0.23.6 at the current pin) and `exiftool` on PATH.
 - CI runs `nix-shell --run "zola build"`; this file is the CI toolchain too.
 
 ## Implementation

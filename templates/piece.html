@@ -4,12 +4,23 @@
 {% block content %}
 {% set full = resize_image(path=page.colocated_path ~ page.extra.image, width=config.extra.full_width, op="fit_width") %}
 <article class="piece">
-  <figure class="piece-figure">
-    <a href="{{ page.permalink ~ page.extra.image }}">
-      <img src="{{ full.url }}" width="{{ full.width }}" height="{{ full.height }}"
-           alt="{{ page.extra.alt | default(value=page.title) }}">
-    </a>
-  </figure>
+  <div class="piece-images">
+    <figure class="piece-figure">
+      <a href="{{ page.permalink ~ page.extra.image }}">
+        <img src="{{ full.url }}" width="{{ full.width }}" height="{{ full.height }}"
+             alt="{{ page.extra.alt | default(value=page.title) }}">
+      </a>
+    </figure>
+    {%- for extra_image in page.extra.images | default(value=[]) %}
+    {%- set more = resize_image(path=page.colocated_path ~ extra_image.file, width=config.extra.full_width, op="fit_width") %}
+    <figure class="piece-figure">
+      <a href="{{ page.permalink ~ extra_image.file }}">
+        <img src="{{ more.url }}" width="{{ more.width }}" height="{{ more.height }}"
+             alt="{{ extra_image.alt | default(value=page.title) }}" loading="lazy">
+      </a>
+    </figure>
+    {%- endfor %}
+  </div>
   <div class="piece-meta">
     <h1>{{ page.title }}</h1>
     <dl>

@@ -31,3 +31,12 @@
 **Did:**
 - `exiftool -all=` on all images, then restored ICC profiles from originals (10/12 are Display P3; my "usually sRGB" premise was wrong). Merged the duplicate into `untitled-10` (close-up main + `studio.jpg`); renumbered to 11 works.
 - Added optional `[[extra.images]]` to `templates/piece.html` + `.piece-images` in `sass/_piece.scss`; exiftool added to `shell.nix`; README, sidecars, and lesson updated. Committed, not pushed.
+
+## 18:50 Statement on home page
+**User:** Add a section on the homepage for an artist statement of intent
+**Asked:**
+- "A statement page already exists: `content/statement.md` → `/statement/`, linked in the nav, still placeholder text (three sections: What I make / Why / What's next). The home page (`templates/index.html`) currently shows only the one-line intro from `content/_index.md` followed by the grid. How should the home-page statement relate to that page?" Options: Excerpt + link (Recommended) / Full text on home / Move it to home only / Separate short version. → **Full text on home**
+- "Where on the home page should the statement sit relative to the grid of works?" Options: Below the grid / Above the grid / Beside the grid (wide screens). → **Below the grid**
+
+**Did:**
+- `templates/index.html` renders all of `statement.md` via `get_page` below the grid in `section#statement`, with its own placeholder notice; `.home-statement` styles in `sass/_prose.scss`; sidecars updated. Committed, not pushed.

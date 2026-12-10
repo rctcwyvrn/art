@@ -11,6 +11,16 @@
 }
 .prose h3 { font-size: 1rem; margin: 1.5rem 0 0.25rem; }
 
+// Home page statement, below the grid.
+.home-statement {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+}
+.home-statement h2 { font-size: 1.1rem; }
+.home-statement > h2 { font-size: 1.75rem; border-bottom: 0; margin-top: 0; }
+.home-statement .placeholder-banner { margin: 0 0 1rem; }
+
 // Resume: tighter rhythm, prints cleanly.
 .resume p, .resume li { margin: 0.25rem 0; }
 

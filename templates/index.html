@@ -6,4 +6,10 @@
 {% set works = get_section(path="works/_index.md") %}
 {% set grid_pages = works.pages %}
 {% include "partials/grid.html" %}
+{% set statement = get_page(path="statement.md") %}
+<section class="home-statement prose" id="statement">
+  <h2>{{ statement.title }}</h2>
+  {% if statement.extra.placeholder %}<p class="placeholder-banner">Statement is placeholder &mdash; replace before publishing.</p>{% endif %}
+  {{ statement.content | safe }}
+</section>
 {% endblock content %}

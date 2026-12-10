@@ -2,26 +2,17 @@
 title = "Resume"
 
 [extra]
-placeholder = true
+placeholder = false
 class = "resume"
 +++
 
-PLACEHOLDER &middot; email@example.com &middot; City
+Lily Lin &middot; lily [at] wintergarden.systems &middot; Brooklyn, NY
 
 ## Education
 
-### Degree, Institution — Year
-TODO
-
-## Exhibitions
-
-- Year — Show title, Venue, City
-
-## Experience
-
-### Role, Organisation — Years
-- TODO
+Bachlors of Science, Combined Major in Mathematics and Computer Science, University of British Columbia, 2023
 
 ## Skills
-
-TODO
+- Strong drive and extremely good work ethic. Proved by years of experience in a technical field
+- Passion and ideas to create. Driven by years of mental health struggle.
+- Skilled software engineer, with three years of experience at a top finance firm. See our technical resume [here](/resume-swe.pdf)

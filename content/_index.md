@@ -1,8 +1,10 @@
 +++
-title = "ririryn"
+title = "Lily Lin"
 
 [extra]
-placeholder = true
+placeholder = false
 +++
 
-PLACEHOLDER: one or two lines introducing yourself and the work.
+Turning our pain into art. Paintings by someone who's suffered from mental illness for decades.
+
+We hope they bring out something in you, whether painful or comforting.

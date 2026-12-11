@@ -6,6 +6,7 @@ Site-wide zola config: URL, title, build switches, and image sizes the templates
 ## Interface
 - `base_url` = `https://art.ririryn.com` (must agree with `static/CNAME`).
 - `title` → site name in header, footer, `<title>`.
+- `description` → default `<meta name="description">` in `templates/base.html` and fallback link-preview description in `templates/partials/social_meta.html`.
 - `default_language` → `<html lang>`.
 - `extra.thumb_width` (grid thumbnails), `extra.full_width` (piece page image), in px.
 - `extra.og_image` (path relative to `content/`, currently `works/misgendering/image.jpg`), `extra.og_image_alt`, `extra.og_width`: default link-preview image, read by `templates/partials/social_meta.html`.

@@ -5,18 +5,20 @@ title = "Statement of intent"
 placeholder = false
 +++
 
-We are a deeply broken, damaged, and hurting plural system who turn our pain into art. We hope that our work evokes emotions within you in the way that they do for us, either comfort or pain.
+We are a deeply broken, damaged, and hurting plural system who turn our pain into art. We hope our work stirs something in you the way it does in us, whether comfort or pain.
 
-We hope that if you see some of yourself in our paintings that you take care of yourself today. Yes, today. I love you.
+If you see some of yourself in our paintings, we hope you take care of yourself today. Yes, today. I love you.
 
-## What I make
+## What we make
 
-Oil on canvas and digital art on an old iPad. Currently painting part-time with the Art Students League of NYC.
+Palette-knife oil on canvas, and digital art in Procreate on iPad. Currently painting part-time with the Art Students League of New York.
 
 ## Why
 
-Our emotions are overwhelming and they need somewhere to go. We have a drive to create and painting is just the medium of choice.
+Our emotions are overwhelming and they need somewhere to go. We have a drive to create, and painting is the medium we chose.
+
+We've lived a lot for our age: being disabled, queer, neurodivergent, Asian, and plural. We want to share those experiences and feelings through our artwork.
 
 ## What's next
 
-Larger, more ambitious projects on larger canvases. More representations of our pain as well as soothing projects to balance them out.
+More ambitious projects on bigger canvases. More representations of our pain as well as soothing projects to balance them out.

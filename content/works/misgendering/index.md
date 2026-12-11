@@ -3,6 +3,7 @@ title = "Misgendering"
 date = 2026-12-09T11:59:55
 
 [extra]
+medium = "Oil on canvas"
 image = "image.jpg"
 alt = "Close view of a painting: Three large blue male symbol markers stabbing into a girl, with blood streaming out of the wounds and pooling on the floor."
 immich_id = "25a7c09c-508c-4b8e-9d4e-91535a7fd60d"
